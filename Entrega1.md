@@ -1,10 +1,10 @@
-# **Idea del proyecto: **
+# Idea del proyecto: 
 Prode de la Liga Argentina de fútbol
 Este proyecto tiene como objetivo desarrollar una página web interactiva que permita a los usuarios participar en un "prode" de la liga argentina de fútbol. La plataforma no solo permitirá a los usuarios realizar predicciones sobre los resultados de los partidos, sino que también ofrecerá una experiencia rica en funciones como rankings, estadísticas, y opciones sociales, creando una comunidad en torno al deporte más popular del país.
 Un "prode" es un juego de predicciones muy popular en Argentina, especialmente en el ámbito del fútbol. En este juego, los participantes intentan predecir los resultados de los partidos de la liga, y ganan puntos según la precisión de sus predicciones. Al final de la temporada, el jugador con más puntos suele recibir algún tipo de reconocimiento o premio.
 La motivación que encontramos es que este tipo de webs ya no son tan populares dentro del dominio de la gente debido a la baja en la oferta de alternativas Online/Offline en comparación a los últimos años. 
 Con este proyecto esperamos revivir el fanatismo por el prode de manera similar a como ocurrió durante el mundial de Qatar 2022 donde muchas personas se volcaron por estas alternativas a modo de entretenimiento. 
-## ### Features principales:
+## Features principales:
 ### 1. Registro de Usuarios:
 Registro y Login: Permite a los usuarios crear una cuenta o iniciar sesión.
 Perfil de Usuario: Los usuarios pueden personalizar sus perfiles con nombre de usuario, avatar, y opciones de privacidad.
