@@ -1,6 +1,7 @@
 ## Diagrama de flujo de estados de usuarios
-![](https://drive.google.com/file/d/1rFFldkpCDChOZps6VeyOLUbPonuf4QXu/view?usp=sharing)
-![https://drive.google.com/file/d/1rFFldkpCDChOZps6VeyOLUbPonuf4QXu/view](https://drive.google.com/file/d/1rFFldkpCDChOZps6VeyOLUbPonuf4QXu/view)
+
+![diagramaFlujoEstadoUsuario](https://drive.google.com/uc?id=1rFFldkpCDChOZps6VeyOLUbPonuf4QXu)
+
 Lista de estados:
 * No registrado
 * Registrado/No verificado --> Podria dejarse como No verificado
@@ -9,3 +10,14 @@ Lista de estados:
 * Suspendido
 
 ## Diagrama de flujo de paginas
+![diagramaFlujoPagina](https://drive.google.com/uc?id=1W8QHM26awGOE_hYTwTgdvReQeZAVJgdU)
+
+Lista de paginas:
+* Inicio
+* Foro
+* Prode
+* Perfil de usuario
+* Formulario de login
+* Formulario de recuperar contrasena
+* Formulario de registro
+
