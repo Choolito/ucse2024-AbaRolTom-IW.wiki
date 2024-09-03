@@ -9,12 +9,14 @@ Usuarios:
 * nombre
 * apellido
 * admin
+
 Prediccion:
 * id_postgreSQL -- PK 
 * partido -- FK
 * usuario -- FK
 * prediccion_local
 * prediccion_visitante
+
 Partido:
 * id_postgreSQL -- PK
 * equipo_local -- FK
@@ -23,6 +25,7 @@ Partido:
 * goles_local
 * goles_visitante
 * fecha_liga
+
 Equipo:
 * id_postgreSQL -- PK
 * nombre
