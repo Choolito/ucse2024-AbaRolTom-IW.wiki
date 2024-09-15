@@ -178,37 +178,46 @@ Características:
 
 ## Perfiles de Usuarios:
 ### Ejemplo 1: Juan, 35 años, Aficionado al Fútbol
-Descripción: Juan es un fanático del fútbol que sigue a su equipo favorito y la liga argentina de cerca. Disfruta de la competencia amistosa con sus amigos y busca demostrar su conocimiento del deporte a través de sus predicciones en el prode.
+* Descripción: Juan es un fanático del fútbol que sigue a su equipo favorito y la liga argentina de cerca. Disfruta de la competencia amistosa con sus amigos y busca demostrar su conocimiento del deporte a través de sus predicciones en el prode.
+* Trabajo: Juan es empleado en una empresa de logística, lo que le permite tener algo de tiempo libre durante el día para revisar sus predicciones.
+* Nivel técnico: Tiene un nivel técnico intermedio, está familiarizado con el uso de sitios web y aplicaciones móviles, pero prefiere plataformas simples y directas.
+* Acceso: Utiliza principalmente su teléfono móvil para acceder al sitio durante su tiempo libre o en el trabajo, aunque ocasionalmente también accede desde su computadora de escritorio en casa.
 
 Motivaciones:
 
-* Competir con amigos y colegas para ver quién es el mejor en predecir resultados.
+1. Competir con amigos y colegas para ver quién es el mejor en predecir resultados.
 
-* Ganar premios o reconocimiento dentro de la comunidad del sitio.
+2. Ganar premios o reconocimiento dentro de la comunidad del sitio.
 
-* Mantenerse involucrado con la liga argentina de una manera interactiva.
+3. Mantenerse involucrado con la liga argentina de una manera interactiva.
 
 ### Ejemplo 2: Lucía, 28 años, Profesional de Marketing Deportivo
-Descripción: Lucía trabaja en la industria del marketing deportivo y utiliza el sitio como una herramienta para comprender las tendencias y preferencias de los aficionados al fútbol. Aunque no participa activamente en las predicciones, sigue de cerca las estadísticas y las opiniones de los usuarios.
+* Descripción: Lucía trabaja en la industria del marketing deportivo y utiliza el sitio como una herramienta para comprender las tendencias y preferencias de los aficionados al fútbol. Aunque no participa activamente en las predicciones, sigue de cerca las estadísticas y las opiniones de los usuarios.
+* Trabajo: Profesional de marketing en una agencia especializada en deportes, Lucía está constantemente analizando el comportamiento de los aficionados.
+* Nivel técnico: Tiene un nivel técnico alto. Está acostumbrada a usar herramientas digitales avanzadas para la gestión de datos y análisis de comportamiento.
+* Acceso: Prefiere usar su computadora de escritorio en su trabajo para obtener análisis detallados, pero también revisa el sitio desde su dispositivo móvil cuando está fuera de la oficina.
 
 Motivaciones:
 
-* Analizar las tendencias de predicción y el comportamiento de los usuarios para su trabajo.
+1. Analizar las tendencias de predicción y el comportamiento de los usuarios para su trabajo.
 
-* Mantenerse al día con las estadísticas y análisis de los partidos de la liga argentina.
+2. Mantenerse al día con las estadísticas y análisis de los partidos de la liga argentina.
 
-* Participar en la comunidad a través de foros y discusiones para entender mejor las opiniones de los fans.
+3. Participar en la comunidad a través de foros y discusiones para entender mejor las opiniones de los fans.
 
 ### Ejemplo 3: Martín, 42 años, Administrador del Sitio
-Descripción: Martín es parte del equipo de administración del sitio. Es un apasionado del fútbol y la tecnología, y disfruta de mantener la plataforma funcionando sin problemas mientras asegura una experiencia de usuario positiva.
+* Descripción: Martín es parte del equipo de administración del sitio. Es un apasionado del fútbol y la tecnología, y disfruta de mantener la plataforma funcionando sin problemas mientras asegura una experiencia de usuario positiva.
+* Trabajo: Es ingeniero en sistemas, y se dedica a la administración de la plataforma en su tiempo libre. Su trabajo principal es como desarrollador web en una empresa tecnológica.
+* Nivel técnico: Posee un nivel técnico avanzado, con experiencia en administración de sistemas y desarrollo web.
+* Acceso: Utiliza tanto la computadora de escritorio como su laptop para gestionar y supervisar el sitio. Aunque puede acceder desde su móvil para tareas rápidas, prefiere el escritorio para operaciones más complejas.
 
 Motivaciones:
 
-* Asegurar que el sitio sea accesible y funcional para todos los usuarios.
+1. Asegurar que el sitio sea accesible y funcional para todos los usuarios.
 
-* Mantener el contenido actualizado y relevante, como resultados y estadísticas.
+2. Mantener el contenido actualizado y relevante, como resultados y estadísticas.
 
-* Moderar la comunidad para garantizar que las interacciones sean respetuosas y constructivas.
+3. Moderar la comunidad para garantizar que las interacciones sean respetuosas y constructivas.
 # Escenarios
 ## Escenario 1: Competir con amigos en el Prode
 Quién: Usuario Participante (ej. Juan, 35 años, Aficionado al Fútbol)
