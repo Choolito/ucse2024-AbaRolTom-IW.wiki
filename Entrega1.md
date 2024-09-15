@@ -235,7 +235,7 @@ Cómo lo logra:
 * Confirmación y cierre de predicciones: Revisa sus selecciones y las confirma. Una vez que la fecha límite de predicciones se alcanza (justo antes del inicio de los partidos), el sistema bloquea la posibilidad de hacer cambios.
 * Consulta de rankings y resultados: Después de la jornada, Juan consulta el ranking general y el ranking por fecha para ver cómo se ubica en comparación con sus amigos y otros usuarios.
 
-Interacción social: Entra al foro de su grupo de amigos o liga privada para discutir los resultados y las predicciones, interactuando con la comunidad.
+* Interacción social: Entra al foro de su grupo de amigos o liga privada para discutir los resultados y las predicciones, interactuando con la comunidad.
 ## Escenario 2: Analizar tendencias de predicción
 Quién: Usuario Observador (ej. Lucía, 28 años, Profesional de Marketing Deportivo)
 
@@ -251,20 +251,15 @@ Cómo lo logra:
 
 * Recolección de datos: Extrae los datos relevantes y los utiliza para su trabajo en marketing deportivo, identificando patrones y preferencias entre los aficionados al fútbol.
 
-## Escenario 3: Administrar y moderar la plataforma
-Quién: Administrador del Sitio (ej. Martín, 42 años, Administrador del Sitio)
+## Escenario 3: Seguir las estadísticas sin hacer predicciones
+Quién: Usuario Observador (ej. Lucía, 28 años, Profesional de Marketing Deportivo)
 
-Para qué: Martín necesita asegurar que el sitio funcione sin problemas, que el contenido esté actualizado y que las interacciones entre usuarios sean respetuosas y constructivas.
+Para qué: Lucía quiere mantenerse informada sobre las estadísticas de los equipos y jugadores de la Liga Argentina, sin necesidad de hacer predicciones, para analizar tendencias y comportamientos.
 
 Cómo lo logra:
-
-* Revisión del estado del sitio: Martín inicia sesión en su cuenta de administrador y revisa los paneles de control para asegurarse de que todos los sistemas (login, predicciones, rankings) estén funcionando correctamente.
-
-* Actualización de contenido: Pública los resultados oficiales de los partidos y actualiza las estadísticas en la sección correspondiente para que los usuarios puedan consultar la información más reciente.
-
-* Moderación de foros: Entra en las secciones de comentarios y foros, donde revisa las interacciones de los usuarios, eliminando contenido inapropiado y respondiendo a preguntas comunes.
-
-* Soporte a usuarios: Revisa las solicitudes de soporte técnico enviadas por los usuarios y las gestiona, solucionando problemas o escalándolos al equipo técnico si es necesario.
-
-* Gestión de ligas y reglas: Modifica las reglas del prode o los formatos de las ligas privadas según las necesidades de los usuarios y asegura que todo esté configurado para la siguiente jornada.
+* Acceso al sitio: Lucía accede al sitio desde su dispositivo móvil o computadora de escritorio.
+* Exploración de estadísticas: Navega a la sección de estadísticas y análisis, donde encuentra información actualizada sobre los equipos, los jugadores y el rendimiento de la liga.
+* Filtro de datos: Utiliza las herramientas de filtrado del sitio para enfocarse en los equipos o jugadores que más le interesan, seleccionando datos por fechas, goles, posiciones en la tabla, etc.
+* Comparación de predicciones y resultados: Aunque no hace predicciones, Lucía revisa las tendencias de las predicciones de otros usuarios y compara esos datos con los resultados reales de los partidos, para detectar patrones que podrían ser útiles en su trabajo.
+* Participación en foros: Participa en las discusiones de la comunidad, ofreciendo su análisis y leyendo las opiniones de otros usuarios sobre las tendencias de los partidos.
 
