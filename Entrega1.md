@@ -50,7 +50,7 @@ Ventajas:
 
 Desventajas:
 
-* Cobertura limitada: Solo cubre la Superliga, lo que puede ser una limitación para quienes buscan predecir en otras competiciones.
+* Falta de integración con redes sociales: No permite a los usuarios compartir fácilmente sus predicciones o resultados en redes sociales, lo que limita la viralización y el crecimiento orgánico de la comunidad.
 
 * Falta de comunidad: Aunque tiene un ranking, carece de funciones sociales que permitan la interacción entre usuarios.
 
