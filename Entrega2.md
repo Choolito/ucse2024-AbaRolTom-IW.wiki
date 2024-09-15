@@ -1,6 +1,6 @@
 ## Diagrama de flujo de estados de usuarios
 
-![diagramaFlujoEstadoUsuario](https://drive.google.com/uc?id=1rFFldkpCDChOZps6VeyOLUbPonuf4QXu)
+![diagramaFlujoEstadoUsuario](https://drive.google.com/uc?id=1TXz8qUpMPIhEAh6_BHleZDnV7F7jz7gk)
 
 Lista de estados:
 * No registrado
