@@ -20,4 +20,5 @@ Lista de paginas:
 * Formulario de login
 * Formulario de recuperar contrasena
 * Formulario de registro
+* Verificacion Enviada
 
