@@ -10,7 +10,7 @@ Lista de estados:
 * Suspendido
 
 ## Diagrama de flujo de paginas
-![diagramaFlujoPagina](https://drive.google.com/uc?id=1W8QHM26awGOE_hYTwTgdvReQeZAVJgdU)
+![diagramaFlujoPagina](https://drive.google.com/uc?id=1qrVDatyQK0V9dcrz2amM3Fgnn1Xq_yal)
 
 Lista de paginas:
 * Inicio
